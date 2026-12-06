@@ -1,0 +1,6 @@
+{
+  "name": "Santa's Sleigh Logistics 3D",
+  "description": "Prototipo móvil 3D de logística navideña en Three.js: acomoda regalos modulares en el trineo de Santa, optimiza capacidad y peso, despega hacia ciudades del mundo y mejora tu trineo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
